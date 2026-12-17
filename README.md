@@ -1,226 +1,160 @@
-<div align="center">
+<!--
+  Hi, source reader.
+  Everything you see up there is drawn by scripts/build_art.py: no stock art, no fonts, no services.
+  The room runs on a 90-second day if you leave the tab open. The train is on time.
+-->
 
-<a href="https://ved.snowbros.me" title="Launch the interactive developer portfolio">
-  <img src="./assets/cover.svg" width="100%" alt="Ved Chauhan, founder of SNOWBROS. I build the engine and the experience. Original command-center artwork." />
+<a href="https://ved.snowbros.me">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/room-night.svg" />
+    <img src="./assets/room-day.svg" width="100%" alt="Illustration of Ved's room: a beige CRT on a wooden desk reads VED.EXE, a cat sleeps on the windowsill, and a countryside train passes outside. Over about a minute and a half the afternoon turns to golden hour and then to night." />
+  </picture>
 </a>
 
-**[SNOWBROS](https://snowbros.me)** &nbsp; / &nbsp; **[ENTER VED.EXE](https://ved.snowbros.me)** &nbsp; / &nbsp; **[LINKEDIN](https://www.linkedin.com/in/ved-chauhan2107/)** &nbsp; / &nbsp; **[EMAIL](mailto:vedchauhan2107@gmail.com)**
+<p align="center"><sub><b>VED.EXE</b> &nbsp;·&nbsp; v26.12, the summer build &nbsp;·&nbsp; shipped in December, as is tradition</sub></p>
 
-<sub>PATAN, GUJARAT, INDIA &nbsp; / &nbsp; WORKING WORLDWIDE &nbsp; / &nbsp; <a href="https://github.com/snowbros-labs">SNOWBROS ON GITHUB</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/company/snowbros-studio/">SNOWBROS ON LINKEDIN</a></sub>
+<br/>
 
-</div>
+<img src="./assets/sky-morning.svg" width="100%" alt="" />
 
----
+### 07:40 &nbsp;Good morning
 
-### `01 // WHOAMI`
+Hey, I'm **Ved Chauhan**. I study Computer Engineering at Ganpat University, live in Patan, Gujarat, and run **[SNOWBROS](https://snowbros.me)**, a small independent software studio.
 
-I'm **Ved Chauhan**, founder of **[SNOWBROS](https://snowbros.me)** — an independent software engineering studio. I work at the intersection of **deep engineering** and **expressive product design**.
+I like building the whole thing: the database rule that won't let a balance go wrong, the Rust binary that reads an entire codebase before you've finished blinking, and the easing curve on the button you press afterwards. I care about both ends equally, which is roughly why my projects take longer than planned and end up with more commits than anyone expected.
 
-I turn complex problems into usable software — from an antimicrobial-resistance research prototype to a native media engine, direct device transfer, financial ledgers, developer tools and interactive interfaces. I build both **the system and the experience**.
-
-> **My rule:** make the core dependable, then make the experience unforgettable.
+Outside the editor: old digital cameras, CRT monitors, trains that run past paddy fields, and problems that keep me up a little later than they should.
 
 <table>
-<tr><td width="33%" valign="top"><b>ENGINEER</b><p>Systems, developer tools, architecture, security, and correctness.</p></td>
-<td width="33%" valign="top"><b>DESIGN</b><p>Interaction, motion, visual identity, and thoughtful details.</p></td>
-<td width="34%" valign="top"><b>SHIP</b><p>Real products, real deployments, and long-term ownership.</p></td></tr>
+<tr>
+<td width="33%" valign="top"><b>I build</b><br/>Developer tools, native desktop apps, research software and full-stack products.</td>
+<td width="33%" valign="top"><b>I care about</b><br/>Correctness you can prove, speed you can feel, and interfaces with no rough edges.</td>
+<td width="34%" valign="top"><b>I'm open to</b><br/>Engineering roles, freelance and product work, open source and research collaborations.</td>
+</tr>
 </table>
 
-<div align="center">
-
-[**Explore the work ↓**](#02--selected-work) &nbsp; · &nbsp; [**See my toolbox ↓**](#03--the-toolbox) &nbsp; · &nbsp; [**Start a conversation ↓**](#05--open-channel)
-
-</div>
-
----
-
-### `02 // SELECTED WORK`
-
-A curated engineering portfolio: research, desktop software, native tools, cross-platform apps and experimental interfaces. Each card links to source; expand the captures to see real product screens.
-
-<a href="https://github.com/amrdrugrepurposing/amr-drug-repurposing-1"><img src="./assets/project-amr.svg" width="100%" alt="AMR DRUGG computational research pipeline"/></a>
-
-**RESEARCH PROTOTYPE** · [Research repository](https://github.com/amrdrugrepurposing/amr-drug-repurposing-1) · [Live prototype](https://amr-drug-repurposing.vercel.app)
-
-**Computational screening for antimicrobial-resistance research.** An interdisciplinary research product joining real drug data with reproducible molecular-computation workflows.
-
-- **Pipeline:** ChEMBL and FDA sources → RDKit/Morgan fingerprints → machine-learning benchmarking → AutoDock Vina docking → clinical-context review.
-- **Quality:** source provenance, scaffold-aware validation, clear model limitations, inspectable scientific dashboard.
-- **Scientific boundary:** predictions are hypotheses for experimental validation; they are **not** proof a drug treats resistant infection.
-
-<details><summary>↳ See the real product interface</summary><br/>
-<img src="https://raw.githubusercontent.com/VED2107/snowbros/main/public/work/amr-d.jpg" width="760" alt="Actual SNOWBROS AMR screening site screenshot."/>
-<br/><sub>Capture from the <a href="https://github.com/VED2107/snowbros/tree/main/public/work">SNOWBROS studio work gallery</a></sub>
-</details>
-
 <br/>
-<a href="https://github.com/VED2107/nova"><img src="./assets/project-nova.svg" width="100%" alt="NOVA native desktop media player"/></a>
 
-**WINDOWS WORK IN PROGRESS** · [Source & status](https://github.com/VED2107/nova) · [NOVA site](https://nova.snowbros.me)
+<img src="./assets/sky-afternoon.svg" width="100%" alt="" />
 
-**A privacy-first media player that shows what the engine really knows.** Built with Rust, Tauri 2, React and native libmpv rendering.
+### 13:20 &nbsp;Things I've built
 
-- **Playback:** engine-confirmed controls, hardware-decoder fallback, frame-accurate seeking, A–B loops, and media queue.
-- **Library:** local SQLite resume, background scanning, full-text search, offline operation — no account or telemetry.
-- **Status:** Windows preview only; repository explicitly says it is **not ready for end users**. Mobile is experimental.
-
-<details><summary>↳ See the real product interface</summary><br/>
-<img src="https://raw.githubusercontent.com/VED2107/snowbros/main/public/work/nova-d.jpg" width="760" alt="Actual NOVA project site preview."/>
-<br/><sub>Capture from the <a href="https://github.com/VED2107/snowbros/tree/main/public/work">SNOWBROS studio work gallery</a></sub>
-</details>
-
-<br/>
-<a href="https://github.com/VED2107/swiftdrop"><img src="./assets/project-swiftdrop.svg" width="100%" alt="SwiftDrop local Wi-Fi file transfer"/></a>
-
-**CROSS-DEVICE PRODUCT** · [Source & installation](https://github.com/VED2107/swiftdrop) · [SwiftDrop site](https://swiftdrop.snowbros.me)
-
-**Send photos and files directly between a phone and PC over local Wi-Fi.** No cloud storage, no account and no phone installation required for the iPhone browser flow.
-
-- **Architecture:** native Windows/Android builds, Node-based PC endpoint, browser pairing via QR and explicit PC approval.
-- **Engineering:** parallel chunk transfers, streaming writes, resume and integrity tests; PC-to-phone data streams from disk.
-- **Separate experiment:** a phone-to-phone path uses WebRTC; it is not the main Windows-PC transfer protocol.
-
-<details><summary>↳ See the real product interface</summary><br/>
-<img src="https://raw.githubusercontent.com/VED2107/snowbros/main/public/work/swiftdrop-d.jpg" width="760" alt="Actual SwiftDrop transfer product preview."/>
-<br/><sub>Capture from the <a href="https://github.com/VED2107/snowbros/tree/main/public/work">SNOWBROS studio work gallery</a></sub>
-</details>
-
-<br/>
-<a href="https://github.com/VED2107/accounic"><img src="./assets/project-accounic.svg" width="100%" alt="Accounic ledger web Android and Windows"/></a>
-
-**CROSS-PLATFORM RELEASE** · [Source](https://github.com/VED2107/accounic) · [Latest releases](https://github.com/VED2107/accounic/releases/latest)
-
-**One financial ledger, three client experiences.** The database — not each client — owns every accounting balance.
-
-- **Clients:** Next.js browser application plus Flutter Android and Windows.
-- **Data contracts:** currency-of-record, FIFO settlement allocation, validated RPCs and PostgreSQL/Supabase row-level security.
-- **Verification:** SQL assertions and real-HTTP tenant-isolation checks; deliberate release approvals.
-
-<details><summary>↳ See the real product interface</summary><br/>
-<img src="https://raw.githubusercontent.com/VED2107/snowbros/main/public/work/accounic-d.jpg" width="760" alt="Accounic real interface capture."/>
-<br/><sub>Capture from the <a href="https://github.com/VED2107/snowbros/tree/main/public/work">SNOWBROS studio work gallery</a></sub>
-</details>
-
-<br/>
-<a href="https://github.com/snowbros-labs/atlas"><img src="./assets/project-atlas.svg" width="100%" alt="Snowbros Atlas native code analysis"/></a>
-
-**OPEN SOURCE DEVELOPER TOOL** · [Source & setup](https://github.com/snowbros-labs/atlas) · [Documentation](https://github.com/snowbros-labs/atlas#contents)
-
-**A Rust codebase analyzer for the problems that exist between files.** Shared semantic representation, evidence-backed findings and deterministic analysis.
-
-- **Architecture:** Rust, tree-sitter, incremental caching, LSP, editor integration and SARIF reporting.
-- **Coverage:** import cycles, dependency/dead-file issues and Next.js server/client boundary mistakes across JavaScript/TypeScript and Python.
-- **Run:** `npx snowbros analyze`.
-
-<details><summary>↳ See the real product interface</summary><br/>
-<img src="https://raw.githubusercontent.com/VED2107/snowbros/main/public/work/atlas-d.jpg" width="760" alt="Atlas real static analysis report."/>
-<br/><sub>Capture from the <a href="https://github.com/VED2107/snowbros/tree/main/public/work">SNOWBROS studio work gallery</a></sub>
-</details>
-
-<br/>
-<a href="https://ved.snowbros.me"><img src="./assets/project-vedexe.svg" width="100%" alt="VED.EXE interactive retro developer portfolio"/></a>
-
-**INTERACTIVE PERSONAL PORTFOLIO** · [Play VED.EXE](https://ved.snowbros.me) · [Source](https://github.com/VED2107/portfolio)
-
-**A portfolio as a playable experience.** Terminal mechanics, CRT-inspired styling, RPG interactions and GSAP motion built with Next.js and TypeScript.
+Five projects, each one real and running, with source you can read. Each one taught me something the hard way.
 
 <br/>
 
-<details>
-<summary><b>+ UNLOCK THE REST OF THE STUDIO / PROJECT INDEX</b></summary>
+<a href="https://amr-drug-repurposing.vercel.app"><img src="./assets/print-amr.svg" width="100%" alt="Photo print of the AMR Drug Repurposing website: 'Old medicines, new questions.' 1,761 approved medicines checked." /></a>
+
+#### AMR Drug Repurposing
+
+**Could a medicine that's already approved for something else work against a drug-resistant superbug?** This research prototype screens 1,761 FDA-approved medicines against four resistant bacteria (MRSA, *E. coli*, *K. pneumoniae* and *M. tuberculosis*). It uses machine-learning models and molecular docking, then publishes every result on a website that shows the evidence behind each number.
+
+- **Why:** repurposing skips years of safety work, because approved drugs already have a known human safety profile. I built it with pharmacy researchers **Kush Patel** and **Aryan Modi** (S. K. Patel College, Ganpat University). They presented it at Research Conclave 2026 and won **second prize**.
+- **My part:** technical lead and principal engineer: data pipeline, labelling, models, docking and the website.
+- **The interesting bits:** censored lab values are honoured (`MIC > 128 µg/mL` can only ever mean *inactive*). Ambiguous measurements are left out, not forced into a class. Every dataset version is content-addressed, and the site says plainly that model scores are not calibrated probabilities.
+- **Built with:** Python, RDKit, scikit-learn, AutoDock Vina, PostgreSQL / Supabase, Next.js.
+- **Status:** a working research prototype. Every prediction is a hypothesis for lab validation, never evidence that a drug works.
+
+[**Open the live site**](https://amr-drug-repurposing.vercel.app) &nbsp;·&nbsp; [Source](https://github.com/amrdrugrepurposing/amr-drug-repurposing-1)
 
 <br/>
 
-| Project | What we built | Explore |
-|:--|:--|:--|
-| **STC Academy** | Education site and command center for academic attendance, fees and administration. | [Source](https://github.com/VED2107/STC) |
-| **Lumen TV** | Cinematic Android TV launcher, remote-first T9 search and lightweight native rendering. | [Source](https://github.com/VED2107/lumen-tv) |
-| **Creative Engineering** | Open-source SNOWBROS interaction/design toolkit and live lab. | [Source](https://github.com/snowbros-labs/creative-engineering) |
-| **Mentor** | Claude Code skill with focused TEACH/BUILD orchestration. | [Source](https://github.com/snowbros-labs/mentor-skill) |
-| **Vinny's Atelier** | The retail system a fashion boutique bills on every day: offline-first till, Razorpay UPI, 268 tests. | Private client system |
-| **Vinnys Vogue** | Luxury fashion storefront and order operations. | [Website](https://www.vinnysvogue.in) |
-| **Lunora Studio** | Bouquet commerce experience with cinematic GSAP storytelling. | [Source](https://github.com/VED2107/lunora-studio) |
-| **Filmica** | Flutter camera experience exploring film-inspired visual effects. | [Source](https://github.com/VED2107/filmica) |
+<a href="https://github.com/snowbros-labs/atlas"><img src="./assets/print-atlas.svg" width="100%" alt="Photo print of a Snowbros Atlas HTML report showing health scores and findings, next to a folded paper map." /></a>
 
-</details>
+#### Snowbros Atlas
 
-#### `RESEARCH // RECOGNITION`
+**A Rust static analyzer for the bugs that live *between* files.** Linters look at one file at a time. Atlas maps the whole project (imports, exports, environment variables and Next.js server/client boundaries) and reports only what it can prove: circular imports, dead files, server-only code leaking into client components, unused dependencies and hardcoded secrets.
 
-The AMR platform was acknowledged in a **Letter of Appreciation** by Shree S. K. Patel College of Pharmaceutical Education & Research, Ganpat University, as documented in my [LinkedIn project update](https://www.linkedin.com/in/ved-chauhan2107/). This recognizes a software engineering contribution to research — **not clinical validation** of any prediction.
+- **The rule I built it around:** same code in, same findings out. A warm-cache run is byte-for-byte identical to a cold one. Anything the resolver can't prove is reported as *unresolved*, never guessed. Every finding carries the evidence chain behind it.
+- **Fast enough to forget about:** axios (431 files) in about 230 ms cold and 76 ms warm. JavaScript, TypeScript and Python all compile into one shared semantic IR.
+- **Ships as:** [npm](https://www.npmjs.com/package/@snowbros/atlas), [crates.io](https://crates.io/crates/snowbros-atlas), a [Homebrew tap](https://github.com/snowbros-labs/homebrew-tap) and a [VS Code extension](https://marketplace.visualstudio.com/items?itemName=snowbros.snowbros-atlas), plus an LSP server and SARIF output for CI.
+- **Built with:** Rust, tree-sitter, LSP, SARIF. Current release: v0.4.0.
 
-### `03 // THE TOOLBOX`
-
-**The tools change. The fundamentals don't.** I choose the stack for the problem, not the other way around.
-
-| Layer | Tools |
-|:--|:--|
-| **Languages** | Rust · TypeScript · JavaScript · Python · Dart · SQL |
-| **Product interfaces** | Next.js · React · Flutter · Tailwind · GSAP · shadcn/ui |
-| **Backend and data** | PostgreSQL · Supabase · Node.js · Prisma · Firebase |
-| **Infrastructure** | tree-sitter · Language Server Protocol · GitHub Actions · Docker |
-| **Practices** | Architecture · security · testing · performance · interaction design |
-
-<div align="center">
-
-`RUST` · `TYPESCRIPT` · `PYTHON` · `NEXT.JS` · `REACT` · `FLUTTER` · `POSTGRESQL` · `SUPABASE` · `DOCKER`
-
-</div>
-
-<details>
-<summary><b>+ OPEN THE ENGINEERING MANIFESTO</b></summary>
-
-<br/>
-
-```text
-01  TRACE THE TRUTH     > Prefer evidence to guesses.
-02  OWN THE CONTRACT    > Put invariants where they can be enforced.
-03  DESIGN THE DETAILS  > Microinteractions are part of quality.
-04  TEST THE EDGES      > Happy paths are not a test strategy.
-05  SHIP & MAINTAIN     > Production is the start, not the finish.
+```sh
+npx snowbros analyze
 ```
 
-</details>
+[**Source & docs**](https://github.com/snowbros-labs/atlas) &nbsp;·&nbsp; [Real-world examples](https://github.com/snowbros-labs/atlas/blob/main/docs/EXAMPLES.md)
 
----
+<br/>
 
-### `04 // GITHUB SIGNAL`
+<img src="./assets/print-trio.svg" width="100%" alt="Three pinned prints: the NOVA media player website with a burned CD, the SwiftDrop website with a paper plane, and an engraved ledger counterfoil stamped PAID for Accounic." />
 
-<div align="center">
+#### NOVA
 
-<a href="https://github.com/VED2107?tab=repositories">
-<img src="https://raw.githubusercontent.com/VED2107/VED2107/output/profile-signal.svg" width="100%" alt="Public GitHub repository metrics and primary languages, refreshed by GitHub Actions"/>
-</a>
+**A calm, honest media player.** It's a Tauri 2 shell with a React UI floating over native libmpv video, plus Rust crates for the play queue, SQLite resume and full-text library search. The UI shows only what the engine has confirmed, never what it hopes happened. Seeking is frame-accurate, and there's no account and no telemetry.
+Windows 0.3.0 is out, with an experimental Android preview. The repo is honest that it isn't ready for everyone yet. &nbsp;[Site](https://nova.snowbros.me) · [Source](https://github.com/VED2107/nova)
 
-<sub>Original SVG graphics generated by <a href="./scripts/generate_profile.py">our own source code</a> every 12 hours from GitHub's public REST API. No external stats servers or invented contributions.</sub>
+#### SwiftDrop
 
-</div>
+**Phone to PC over your own Wi-Fi: no cable, no cloud, no account.** iPhones need no app at all: scan the QR code, tap *Allow* on the PC, and files stream over parallel HTTP chunks straight to disk. Files going the other way stream from disk too, with nothing copied. There are native Flutter apps for Windows and Android, and a separate phone-to-phone path over WebRTC. Currently v1.1.0. &nbsp;[Site](https://swiftdrop.snowbros.me) · [Source](https://github.com/VED2107/swiftdrop)
+
+#### Accounic
+
+**A personal ledger where the database, not the app, owns every balance.** It has three clients: Next.js in the browser and Flutter on Android and Windows, all on one PostgreSQL / Supabase schema. That schema handles FIFO settlement, keeps each entry in the currency it was entered in, and enforces row-level security. CI runs every migration against a throwaway Postgres. The app design is called *Counterfoil & Seal*: settlements land with a rubber stamp. &nbsp;[Latest release](https://github.com/VED2107/accounic/releases/latest) · [Source](https://github.com/VED2107/accounic)
+
+<br/>
+
+<img src="./assets/sky-golden.svg" width="100%" alt="" />
+
+### 17:50 &nbsp;Side quests
+
+Smaller things, client work and experiments. Some are finished, some are still teaching me things.
 
 <details>
-<summary><b>+ EASTER EGG / THE CONTRIBUTION SNAKE</b></summary>
-
+<summary><b>Open the drawer</b></summary>
 <br/>
 
-<div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VED2107/VED2107/output/github-contribution-grid-snake-dark.svg" />
-<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VED2107/VED2107/output/github-contribution-grid-snake.svg" />
-<img src="https://raw.githubusercontent.com/VED2107/VED2107/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
-</picture>
-</div>
+| | |
+|:--|:--|
+| **[Creative Engineering](https://github.com/snowbros-labs/creative-engineering)** | The SNOWBROS toolkit for motion, scroll choreography and interactive 3D, written as an AI skill plus modular TypeScript. |
+| **[Mentor](https://github.com/snowbros-labs/mentor-skill)** | A Claude Code skill that either teaches you a topic from first principles or builds with you like a staff engineer. |
+| **[STC](https://github.com/VED2107/STC)** | An education platform for CBSE and GSEB students: courses, mentorship and exam prep. [Live](https://stc.vercel.app) |
+| **[Lunora Studio](https://github.com/VED2107/lunora-studio)** | A handmade-bouquet shop with GSAP storytelling. *Flowers fade. Memories don't.* |
+| **[Vinny's Vogue](https://github.com/VED2107/vinnys-vogue)** | A fashion storefront with order operations, built on Next.js and PostgreSQL. |
+| **Vinny's Atelier** | The till and back office a fashion boutique runs on every day. Private client work, so no link. |
+| **[CNS Notes](https://cns-notes.vercel.app)** | Exam notes for Cryptography and Network Security, arranged by syllabus, and they work offline. |
+| **[VED.EXE](https://ved.snowbros.me)** | My portfolio, now a quiet editorial site. [Source](https://github.com/VED2107/portfolio) |
+
 </details>
 
-### `05 // OPEN CHANNEL`
+<br/>
 
-**Have a difficult engineering problem, an ambitious product idea, or something that demands both logic and taste?** I build developer tools, products, and carefully designed web experiences through SNOWBROS.
+<img src="./assets/sky-evening.svg" width="100%" alt="" />
 
-<div align="center">
+### 20:30 &nbsp;What I actually work with
 
-**[START A PROJECT](https://snowbros.me/#contact)** &nbsp; · &nbsp; **[OPEN VED.EXE](https://ved.snowbros.me)** &nbsp; · &nbsp; **[LINKEDIN](https://www.linkedin.com/in/ved-chauhan2107/)** &nbsp; · &nbsp; **[EMAIL ME](mailto:vedchauhan2107@gmail.com)**
+The stack follows the problem. Here's what I reach for and where you can see it.
+
+| When I'm building… | I reach for | See it in |
+|:--|:--|:--|
+| Product interfaces | TypeScript, React, Next.js, Tailwind, GSAP | AMR site, VED.EXE, Lunora, Accounic web |
+| Systems & native apps | Rust, Tauri 2, libmpv, tree-sitter, LSP | Atlas, NOVA |
+| Cross-platform & mobile | Flutter / Dart, Expo, some Kotlin for Android TV | Accounic, SwiftDrop, NOVA mobile |
+| Data & backends | PostgreSQL, Supabase, row-level security, SQL tests, Node.js | Accounic, AMR, SwiftDrop |
+| Research & ML | Python, RDKit, scikit-learn, AutoDock Vina | AMR Drug Repurposing |
+| Shipping | GitHub Actions, Docker, SARIF, tagged releases with in-app updates | Atlas, Accounic, AMR |
+
+**A few habits:** I'd rather report *unknown* than guess. I put the rule where it can be enforced: in the database, the type or the test. And I don't call something done until I've watched it work.
+
+**Currently:** finishing the evidence explorer in AMR, getting NOVA ready for people who aren't me, and teaching Atlas more about Python.
 
 <br/>
 
-<a href="mailto:vedchauhan2107@gmail.com"><img src="./assets/signoff.svg" width="100%" alt="Let's build what doesn't exist yet. Contact Ved Chauhan and SNOWBROS." /></a>
+<img src="./assets/sky-night.svg" width="100%" alt="" />
 
-<sub>Artwork in the SNOWBROS identity, [built from source](./scripts/build_art.py) · real project captures · [reproducible GitHub signal](./scripts/generate_profile.py).</sub>
+### 23:50 &nbsp;Before you go
 
-</div>
+If you're hiring, building something, stuck on a hard problem, or just want to talk about cameras, trains or compilers, my inbox is open.
+
+<p>
+<a href="mailto:vedchauhan2107@gmail.com"><b>vedchauhan2107@gmail.com</b></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/ved-chauhan2107/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://ved.snowbros.me">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://snowbros.me">SNOWBROS</a> &nbsp;·&nbsp;
+<a href="https://github.com/snowbros-labs">snowbros-labs</a>
+</p>
+
+The last train's gone, the cat hasn't moved since four, and the monitor says *still here.* Thanks for staying a while. Leave the door open on your way out.
+
+<sub>Every illustration here is drawn in code by <a href="./scripts/build_art.py">scripts/build_art.py</a>. Screenshots are of the real products. How it's made: <a href="./docs/PROFILE-DESIGN.md">docs/PROFILE-DESIGN.md</a>.</sub>
