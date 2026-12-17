@@ -25,13 +25,9 @@ I like building the whole thing: the database rule that won't let a balance go w
 
 Outside the editor: old digital cameras, CRT monitors, trains that run past paddy fields, and problems that keep me up a little later than they should.
 
-<table>
-<tr>
-<td width="33%" valign="top"><b>I build</b><br/>Developer tools, native desktop apps, research software and full-stack products.</td>
-<td width="33%" valign="top"><b>I care about</b><br/>Correctness you can prove, speed you can feel, and interfaces with no rough edges.</td>
-<td width="34%" valign="top"><b>I'm open to</b><br/>Engineering roles, freelance and product work, open source and research collaborations.</td>
-</tr>
-</table>
+**I build** developer tools, native desktop apps, research software and full-stack products.<br/>
+**I care about** correctness you can prove, speed you can feel and interfaces with no rough edges.<br/>
+**I'm open to** engineering roles, freelance and product work, open source and research collaborations.
 
 <br/>
 
@@ -155,6 +151,8 @@ If you're hiring, building something, stuck on a hard problem, or just want to t
 <a href="https://github.com/snowbros-labs">snowbros-labs</a>
 </p>
 
-The last train's gone, the cat hasn't moved since four, and the monitor says *still here.* Thanks for staying a while. Leave the door open on your way out.
+<img src="./assets/room-late.svg" width="100%" alt="The same room after midnight: the lamp is off, the train has gone, the monitor says GOOD NIGHT and the cat is still asleep on the windowsill." />
+
+The last train's gone, the cat hasn't moved since four, and the monitor has finally said goodnight. Thanks for staying a while. Leave the door open on your way out.
 
 <sub>Every illustration here is drawn in code by <a href="./scripts/build_art.py">scripts/build_art.py</a>. Screenshots are of the real products. How it's made: <a href="./docs/PROFILE-DESIGN.md">docs/PROFILE-DESIGN.md</a>.</sub>

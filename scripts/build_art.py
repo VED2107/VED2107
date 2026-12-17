@@ -354,13 +354,13 @@ def monitor(c, night):
     return "".join(o)
 
 
-def screen(c, night):
+def screen(c, night, late=False):
     x0, px = 994 + (256 - pixel_width("VED.EXE", 4.6)) / 2, 4.6
     o = [rect(994, 336, 256, 196, c["screen"], 18),
          '<rect x="994" y="336" width="256" height="196" rx="18" fill="url(#scr)"/>',
          pixel_text("VED.EXE", x0, 372, px, c["phosphor"]),
          pixel_text("V26.12 SUMMER BUILD", x0, 418, 1.6, c["phosphor"], ' opacity=".75"'),
-         pixel_text("STILL HERE." if night else "READY.", x0, 452, 2.4, c["phosphor"], ' opacity=".9"'),
+         pixel_text("GOOD NIGHT." if late else "STILL HERE." if night else "READY.", x0, 452, 2.4, c["phosphor"], ' opacity=".9"'),
          pixel_text(">", x0, 478, 2.4, c["phosphor"]),
          rect(x0 + 16, 478, 11, 17, c["phosphor"], extra=' class="cur"'),
          '<rect x="994" y="336" width="256" height="196" rx="18" fill="url(#scan)" opacity=".35"/>',
@@ -510,12 +510,12 @@ def curtains(c):
     return "".join(out)
 
 
-def room(mode):
+def room(mode, late=False):
     c = ROOM[mode]
     night = mode == "night"
     tod = "night" if night else "room"
     vx, vy, vw, vh = 92, 64, 776, 456
-    ldefs, lbody, lcss = landscape("v", vw, vh, tod, seed=11, train_at=0.36, rail_frac=0.82)
+    ldefs, lbody, lcss = landscape("v", vw, vh, tod, seed=11, train_at=2.0 if late else 0.36, rail_frac=0.82, anim=not late)
     defs = [ldefs,
             f'<clipPath id="pane"><rect x="{vx}" y="{vy}" width="{vw}" height="{vh}"/></clipPath>',
             '<clipPath id="frame"><rect width="1600" height="800" rx="22"/></clipPath>',
@@ -554,7 +554,7 @@ def room(mode):
     b.append(rect(0, 714, W, 10, c["wood2"]) + rect(0, 724, W, 76, c["wood3"]))
     b.append(rect(560, 742, 60, 9, c["wood"], 4))
     b.append(monitor(c, night))
-    b.append(screen(c, night))
+    b.append(screen(c, night, late))
     b.append(headphones(c))
     b.append(keyboard(c))
     b.append(walkman(c))
@@ -570,10 +570,13 @@ def room(mode):
                           f' class="dust" opacity=".7" style="animation-delay:-{f(rng.uniform(0, 14))}s"'))
     if night:  # the room goes dark; only the screen, the lamp and the moon are left
         b.append(rect(0, 0, W, H, "#0B1220", extra=' opacity=".38"'))
-        b.append(screen(c, night))
+        if late:
+            b.append(rect(0, 0, W, H, "#0B1220", extra=' opacity=".25"'))
+        b.append(screen(c, night, late))
         b.append(circ(1122, 440, 300, "url(#monglow)"))
-        b.append(poly([(1452, 490), (1400, 468), (1240, 700), (1600, 700)], "url(#lampcone)"))
-        b.append(f'<ellipse cx="1426" cy="482" rx="22" ry="7" fill="#FFF3C9" transform="rotate(28 1426 482)"/>')
+        if not late:  # lights out for the farewell: only the screen is left on
+            b.append(poly([(1452, 490), (1400, 468), (1240, 700), (1600, 700)], "url(#lampcone)"))
+            b.append(f'<ellipse cx="1426" cy="482" rx="22" ry="7" fill="#FFF3C9" transform="rotate(28 1426 482)"/>')
     b.append(rect(0, 0, W, H, "url(#vig)"))
     b.append(rect(0, 0, W, H, "#000", extra=' filter="url(#grain)" opacity=".22"'))
     css = (lcss + ".cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}"
@@ -592,8 +595,10 @@ def room(mode):
 EGG = "You opened the source. Hi. The train comes every 38 seconds, if you wait for it."
 
 
-def room_static(mode):
-    title, defs, body, css = room(mode)
+def room_static(mode, late=False):
+    title, defs, body, css = room(mode, late)
+    if late:
+        title = "The same room after midnight: lamp off, the train gone, the monitor saying GOOD NIGHT, the cat still asleep."
     return svg(W, H, title, defs, f'<g clip-path="url(#frame)">{body}</g>', css, comment=EGG)
 
 
@@ -773,6 +778,7 @@ def svg(w, h, title, defs, body, css="", comment=""):
 def build():
     ASSETS.mkdir(exist_ok=True)
     out = {"room-day.svg": room_cycle(), "room-night.svg": room_static("night"),
+           "room-late.svg": room_static("night", late=True),
            "print-amr.svg": print_amr(), "print-atlas.svg": print_atlas(), "print-trio.svg": print_trio()}
     for tod in ("morning", "afternoon", "golden", "evening", "night"):
         out[f"sky-{tod}.svg"] = strip(tod)
