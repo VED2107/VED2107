@@ -51,7 +51,7 @@ Five projects, each one real and running, with source you can read. Each one tau
 - **Built with:** Python, RDKit, scikit-learn, AutoDock Vina, PostgreSQL / Supabase, Next.js.
 - **Status:** a working research prototype. Every prediction is a hypothesis for lab validation, never evidence that a drug works.
 
-[**Open the live site**](https://amr-drug-repurposing.vercel.app) &nbsp;·&nbsp; [Source](https://github.com/amrdrugrepurposing/amr-drug-repurposing-1)
+[**Open the live site**](https://amr-drug-repurposing.vercel.app) &nbsp;·&nbsp; [Case study](https://ved.snowbros.me/work/amr-drug-repurposing) &nbsp;·&nbsp; [Source](https://github.com/amrdrugrepurposing/amr-drug-repurposing-1)
 
 <br/>
 
@@ -70,7 +70,7 @@ Five projects, each one real and running, with source you can read. Each one tau
 npx snowbros analyze
 ```
 
-[**Source & docs**](https://github.com/snowbros-labs/atlas) &nbsp;·&nbsp; [Real-world examples](https://github.com/snowbros-labs/atlas/blob/main/docs/EXAMPLES.md)
+[**Source & docs**](https://github.com/snowbros-labs/atlas) &nbsp;·&nbsp; [On SNOWBROS](https://snowbros.me/#case-atlas) &nbsp;·&nbsp; [Case study](https://ved.snowbros.me/work/snowbros-atlas) &nbsp;·&nbsp; [Real-world examples](https://github.com/snowbros-labs/atlas/blob/master/docs/EXAMPLES.md)
 
 <br/>
 
@@ -79,15 +79,15 @@ npx snowbros analyze
 #### NOVA
 
 **A calm, honest media player.** It's a Tauri 2 shell with a React UI floating over native libmpv video, plus Rust crates for the play queue, SQLite resume and full-text library search. The UI shows only what the engine has confirmed, never what it hopes happened. Seeking is frame-accurate, and there's no account and no telemetry.
-Windows 0.3.0 is out, with an experimental Android preview. The repo is honest that it isn't ready for everyone yet. &nbsp;[Site](https://nova.snowbros.me) · [Source](https://github.com/VED2107/nova)
+Windows 0.3.0 is out, with an experimental Android preview. The repo is honest that it isn't ready for everyone yet. &nbsp;[Site](https://nova.snowbros.me) · [Case study](https://ved.snowbros.me/work/nova) · [Source](https://github.com/VED2107/nova)
 
 #### SwiftDrop
 
-**Phone to PC over your own Wi-Fi: no cable, no cloud, no account.** iPhones need no app at all: scan the QR code, tap *Allow* on the PC, and files stream over parallel HTTP chunks straight to disk. Files going the other way stream from disk too, with nothing copied. There are native Flutter apps for Windows and Android, and a separate phone-to-phone path over WebRTC. Currently v1.1.0. &nbsp;[Site](https://swiftdrop.snowbros.me) · [Source](https://github.com/VED2107/swiftdrop)
+**Phone to PC over your own Wi-Fi: no cable, no cloud, no account.** iPhones need no app at all: scan the QR code, tap *Allow* on the PC, and files stream over parallel HTTP chunks straight to disk. Files going the other way stream from disk too, with nothing copied. There are native Flutter apps for Windows and Android, and a separate phone-to-phone path over WebRTC. Currently v1.1.0. &nbsp;[Site](https://swiftdrop.snowbros.me) · [Case study](https://ved.snowbros.me/work/swiftdrop) · [Source](https://github.com/VED2107/swiftdrop)
 
 #### Accounic
 
-**A personal ledger where the database, not the app, owns every balance.** It has three clients: Next.js in the browser and Flutter on Android and Windows, all on one PostgreSQL / Supabase schema. That schema handles FIFO settlement, keeps each entry in the currency it was entered in, and enforces row-level security. CI runs every migration against a throwaway Postgres. The app design is called *Counterfoil & Seal*: settlements land with a rubber stamp. &nbsp;[Latest release](https://github.com/VED2107/accounic/releases/latest) · [Source](https://github.com/VED2107/accounic)
+**A personal ledger where the database, not the app, owns every balance.** It has three clients: Next.js in the browser and Flutter on Android and Windows, all on one PostgreSQL / Supabase schema. That schema handles FIFO settlement, keeps each entry in the currency it was entered in, and enforces row-level security. CI runs every migration against a throwaway Postgres. The app design is called *Counterfoil & Seal*: settlements land with a rubber stamp. &nbsp;[Latest release](https://github.com/VED2107/accounic/releases/latest) · [Case study](https://ved.snowbros.me/work/accounic) · [Source](https://github.com/VED2107/accounic)
 
 <br/>
 
@@ -108,7 +108,7 @@ Smaller things, client work and experiments. Some are finished, some are still t
 | **[STC](https://github.com/VED2107/STC)** | An education platform for CBSE and GSEB students: courses, mentorship and exam prep. [Live](https://stc.vercel.app) |
 | **[Lunora Studio](https://github.com/VED2107/lunora-studio)** | A handmade-bouquet shop with GSAP storytelling. *Flowers fade. Memories don't.* |
 | **[Vinny's Vogue](https://github.com/VED2107/vinnys-vogue)** | A fashion storefront with order operations, built on Next.js and PostgreSQL. |
-| **Vinny's Atelier** | The till and back office a fashion boutique runs on every day. Private client work, so no link. |
+| **Vinny's Atelier** | The till and back office a fashion boutique runs on every day. Private client work: the code stays private, the [case study](https://ved.snowbros.me/work/vinnys-atelier) doesn't. |
 | **[CNS Notes](https://cns-notes.vercel.app)** | Exam notes for Cryptography and Network Security, arranged by syllabus, and they work offline. |
 | **[VED.EXE](https://ved.snowbros.me)** | My portfolio, now a quiet editorial site. [Source](https://github.com/VED2107/portfolio) |
 
