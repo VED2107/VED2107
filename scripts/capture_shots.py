@@ -16,7 +16,7 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 
 OUT = Path(__file__).resolve().parents[1] / "art" / "shots"
-SITES = {"amr": "https://amr-drug-repurposing.vercel.app/", "nova": "https://nova.snowbros.me/",
+SITES = {"amr": "https://amr-drug-repurposing.yaploft.tech/", "nova": "https://nova.snowbros.me/",
          "swiftdrop": "https://swiftdrop.snowbros.me/"}
 
 

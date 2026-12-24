@@ -39,7 +39,7 @@ Five projects, each one real and running, with source you can read. Each one tau
 
 <br/>
 
-<a href="https://amr-drug-repurposing.vercel.app"><img src="./assets/print-amr.svg" width="100%" alt="Photo print of the AMR Drug Repurposing website: 'Old medicines, new questions.' 1,761 approved medicines checked." /></a>
+<a href="https://amr-drug-repurposing.yaploft.tech"><img src="./assets/print-amr.svg" width="100%" alt="Photo print of the AMR Drug Repurposing website: 'Old medicines, new questions.' 1,761 approved medicines checked." /></a>
 
 #### AMR Drug Repurposing
 
@@ -51,7 +51,7 @@ Five projects, each one real and running, with source you can read. Each one tau
 - **Built with:** Python, RDKit, scikit-learn, AutoDock Vina, PostgreSQL / Supabase, Next.js.
 - **Status:** a working research prototype. Every prediction is a hypothesis for lab validation, never evidence that a drug works.
 
-[**Open the live site**](https://amr-drug-repurposing.vercel.app) &nbsp;·&nbsp; [Case study](https://ved.snowbros.me/work/amr-drug-repurposing) &nbsp;·&nbsp; [Source](https://github.com/amrdrugrepurposing/amr-drug-repurposing-1)
+[**Open the live site**](https://amr-drug-repurposing.yaploft.tech) &nbsp;·&nbsp; [Case study](https://ved.snowbros.me/work/amr-drug-repurposing) &nbsp;·&nbsp; [Source](https://github.com/amrdrugrepurposing/amr-drug-repurposing-1)
 
 <br/>
 
