@@ -35,7 +35,7 @@ Outside the editor: old digital cameras, CRT monitors, trains that run past padd
 
 ### 13:20 &nbsp;Things I've built
 
-Five projects, each one real and running, with source you can read. Each one taught me something the hard way.
+Six projects, each one real and running, with source you can read. Each one taught me something the hard way.
 
 <br/>
 
@@ -75,6 +75,10 @@ npx snowbros analyze
 <br/>
 
 <img src="./assets/print-trio.svg" width="100%" alt="Three pinned prints: the NOVA media player website with a burned CD, the SwiftDrop website with a paper plane, and an engraved ledger counterfoil stamped PAID for Accounic." />
+
+#### Skill Deck
+
+**Every Claude Code skill you have, behind one shortcut.** Press `Ctrl+Shift+K`, describe the work, and it ranks your skills and shows which words matched. Apply, and the session you are in gets them at its next step, with no restart. It also draws your codebase as a 3D map that Claude can ask for paths and line numbers. Native Rust, everything stays on the PC, MIT licensed, and looking for contributors. Windows only for now. &nbsp;[Site](https://skilldeck.snowbros.me) · [Case study](https://ved.snowbros.me/work/skill-deck) · [Source](https://github.com/VED2107/skill-deck)
 
 #### NOVA
 
@@ -125,7 +129,7 @@ The stack follows the problem. Here's what I reach for and where you can see it.
 | When I'm building… | I reach for | See it in |
 |:--|:--|:--|
 | Product interfaces | TypeScript, React, Next.js, Tailwind, GSAP | AMR site, VED.EXE, Lunora, Accounic web |
-| Systems & native apps | Rust, Tauri 2, libmpv, tree-sitter, LSP | Atlas, NOVA |
+| Systems & native apps | Rust, Tauri 2, libmpv, tree-sitter, LSP | Atlas, Skill Deck, NOVA |
 | Cross-platform & mobile | Flutter / Dart, Expo, some Kotlin for Android TV | Accounic, SwiftDrop, NOVA mobile |
 | Data & backends | PostgreSQL, Supabase, row-level security, SQL tests, Node.js | Accounic, AMR, SwiftDrop |
 | Research & ML | Python, RDKit, scikit-learn, AutoDock Vina | AMR Drug Repurposing |
