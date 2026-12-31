@@ -152,7 +152,7 @@ If you're hiring, building something, stuck on a hard problem, or just want to t
 <a href="https://www.linkedin.com/in/ved-chauhan2107/">LinkedIn</a> &nbsp;·&nbsp;
 <a href="https://ved.snowbros.me">Portfolio</a> &nbsp;·&nbsp;
 <a href="https://snowbros.me">SNOWBROS</a> &nbsp;·&nbsp;
-<a href="https://github.com/snowbros-labs">snowbros-labs</a>
+<a href="https://github.com/snowbros-labs">SNOWBROS on GitHub</a>
 </p>
 
 <img src="./assets/room-late.svg" width="100%" alt="The same room after midnight: the lamp is off, the train has gone, the monitor says GOOD NIGHT and the cat is still asleep on the windowsill." />
